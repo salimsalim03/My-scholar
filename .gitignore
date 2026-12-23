@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal documents
+*.pdf
+data/
+documents/
+
+# Local AI models
+models/
+
+# Local databases and indexes
+*.db
+*.sqlite
+*.sqlite3
+*.faiss
+indexes/
+
+# Environment variables and secrets
+.env
+
+# Local IDE configuration
+.vscode/
